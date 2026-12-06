@@ -1,0 +1,2 @@
+
+{"type":"shutdown_response","request_id":"shutdown-ruanzhu-coder-1796554829166-eeca34e5","approve":true,"reason":"No active turn; shutdown approved","from":"ruanzhu-coder","timestamp":"2026-12-06T11:00:32.729Z"}
